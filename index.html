@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <title>Matthew's Grade Calculator</title>
+    <head>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <form id="gradeForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+        <hr>
+        <label for="enable">Enabling Assessment (50%)</label>
+        <input type="number" id="enable" min="0" max="50" required>
+        <label for="classpart">Class Participation (20%)</label>
+        <input type="number" id="classpart" min="0" max="20" required>
+        <label for="summative">Summative Assessment (30%)</label>
+        <input type="number" id="summative" min="0" max="30" required>
+        <hr>
+        <button type="submit" id="actionBtn">Calculate my grade</button>
+        </form>
+        <h3 id="gradeText">Your Grade:</h3>
+        <section id="resultCard" class="hidden"></section>
+        <hr>
+        <script src="script.js"></script>
+    </body>
+</html>
